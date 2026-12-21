@@ -110,7 +110,7 @@ export default function OverviewModal({ isOpen, onClose }: OverviewModalProps) {
             </p>
           </section>
 
-          {/* Section 3 */}
+                 {/* Section 3 */}
           <section className="border-t border-white/10 pt-6 space-y-3">
             <h3 className="flex items-baseline gap-2 text-sm sm:text-[15px] font-semibold text-white">
               <span className="font-mono text-xs text-[#F97316] tabular-nums">
@@ -119,7 +119,7 @@ export default function OverviewModal({ isOpen, onClose }: OverviewModalProps) {
               <span>직접 구현 및 고도화한 UX 포인트</span>
             </h3>
             <p className="text-[13.5px] sm:text-sm leading-relaxed text-[#CBD5E1] max-w-[65ch]">
-              실제 3D 분해도를 직접 조작하며 발견한 두 가지 시인성 한계를 개선하기 위해 기능을 직접 기획·수정했습니다.
+              실제 3D 분해도를 직접 조작하며 발견한 시인성 한계와 모션 몰입도를 개선하기 위해 세 가지 핵심 UX 요소를 직접 기획·반영했습니다.
             </p>
             <div className="space-y-3 pt-1">
               <div className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3.5 space-y-1">
@@ -136,6 +136,14 @@ export default function OverviewModal({ isOpen, onClose }: OverviewModalProps) {
                 </p>
                 <p className="text-[13px] leading-relaxed text-[#CBD5E1]">
                   카메라 회전 중심이 중앙에 고정되어 청소기 가장자리 부품을 확대해 보기 불편한 문제를 해결하기 위해, 키보드 방향키와 마우스 우클릭(패닝)으로 시점을 자유롭게 이동해 사각지대 없이 관찰할 수 있도록 개선했습니다.
+                </p>
+              </div>
+              <div className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3.5 space-y-1">
+                <p className="text-[13.5px] font-semibold text-white">
+                  ③ 나비에-스토크스 유체 흐름 기반 시차 분해 모션
+                </p>
+                <p className="text-[13px] leading-relaxed text-[#CBD5E1]">
+                  딱딱하게 끊어지는 기계식 분해 대신 유체의 점성과 압력 흐름을 기술하는 나비에-스토크스(Navier-Stokes) 방정식에서 영감을 얻어, 바깥쪽 레이어부터 시차를 두고 부드럽게 퍼진 뒤 무중력 유체 속에 떠 있는 듯한 파동 부유 애니메이션을 적용했습니다.
                 </p>
               </div>
             </div>
