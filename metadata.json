@@ -1,0 +1,6 @@
+{
+  "name": "샤오미 미지아 로봇청소기 1세대 3D 분해도",
+  "description": "Three.js와 GSAP로 구현한 샤오미 미지아 로봇청소기 1세대(SDJQR01RR) 5층 구조 인터랙티브 3D 분해도 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

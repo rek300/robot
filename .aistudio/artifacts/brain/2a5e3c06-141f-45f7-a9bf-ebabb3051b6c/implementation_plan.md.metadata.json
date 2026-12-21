@@ -1,0 +1,6 @@
+{
+  "summary": "기존 3D 뷰포트와 partsData.ts를 단 한 줄도 수정하지 않고, 중앙 상단 [탐구 개요] 버튼과 1열 세로 스크롤 문서형 Glassmorphism 모달(탐구 동기·핵심 결론·UX 고도화·AI 활용 범위)을 추가하는 구현 계획서입니다.",
+  "updatedAt": "2026-12-21T12:42:30.630966716Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
