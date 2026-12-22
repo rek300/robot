@@ -61,7 +61,7 @@ export default function OverviewModal({ isOpen, onClose }: OverviewModalProps) {
         <div className="flex items-start justify-between gap-4 border-b border-white/10 px-6 sm:px-7 pt-5 pb-4 shrink-0">
           <div>
             <p className="font-mono text-[11px] text-[#F97316] tracking-wide mb-1">
-              SDJQR01RR · 3D 인터랙티브 분해도
+              SDJQR01RR · 3D 인터랙티브 분해도 (10709 김승현)
             </p>
             <h2
               id="overview-modal-title"
